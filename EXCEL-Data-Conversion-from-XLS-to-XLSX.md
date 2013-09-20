@@ -1,0 +1,2 @@
+One of the first challenges in the data extraction pipeline is that my collection of files consists of a mixture of XLS and XLSX files.  Besides being password protected (see other wiki page), we don't want to have to find scripts to deal with both XLS and XLSX files.  So this simple workflow (using MS Supplied tools) will first convert all of the files to a single format for subsequent processing.
+
