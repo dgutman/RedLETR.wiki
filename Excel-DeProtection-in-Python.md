@@ -2,3 +2,5 @@
 
 ## Depencies:  This uses WIN32.DLL calls, so requires Microsoft Excel to be installed ( version > 2007 for XLSX) support
 ## I am using the openpython DLL for this, which is part of the Enthough/Canopy Distribution
+
+##import win32com.client as win32
